@@ -1,3 +1,9 @@
+"""Monday Morning Commit Message entry for make.fun.
+
+Writes one single-sentence git commit message explaining why
+production broke on Monday morning to /output/entry.txt.
+"""
+
 from pathlib import Path
 
 ENTRY = "fix: prod survived the whole weekend untouched and broke 40 seconds after the first Monday login"
@@ -26,3 +32,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+# Deterministic: every run writes the same 96 characters.
