@@ -1,3 +1,6 @@
+"""A commit message about production failing as the workweek begins.
+The joke ties a quiet weekend to the first person signing in.
+This entry produces the same short message on every run."""
 """Monday Morning Commit Message entry for make.fun.
 
 Writes one single-sentence git commit message explaining why
@@ -33,3 +36,4 @@ def main():
 if __name__ == "__main__":
     main()
 # Deterministic: every run writes the same 96 characters.
+# This program outputs a single predetermined message.
